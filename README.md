@@ -48,8 +48,9 @@ The project contains the following main components:
 
 Academic Distributed Systems Project.
 
-## Author
+## Authors
 
-**Dorra Souissi**
+- **Dorra Souissi**
+- **Aya Hammami**
 
-Software Engineering and Information Systems Student.
+Software Engineering and Information Systems Students.
